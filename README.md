@@ -1,19 +1,24 @@
 # DVD Wholesale Shop
 
-DVD Wholesale Shop is an online store offering physical DVD and Blu-ray collections, including TV series box sets, movies and complete series collections.
+DVD Wholesale Shop provides DVDs, Blu-rays, TV series box sets, new releases, and bulk media orders for retailers, online sellers, collectors, and repeat buyers.
 
-## Our Products
+Many products support quantity-based pricing, with clear information about format, disc count, quantity options, and available wholesale price tiers.
 
+## What We Offer
+
+- DVDs and Blu-rays
 - TV series box sets
-- DVD and Blu-ray collections
-- Complete season collections
-- Bulk and wholesale DVD orders
-- Free shipping on available products
+- New releases
+- Bulk and mixed-title orders
+- Quantity-based wholesale pricing
+- International order support
 
-## Visit Our Website
+## Visit DVD Wholesale Shop
 
-Browse available titles and new releases at:
+Browse available products:
 
 [DVD Wholesale Shop](https://dvdwholesaleshop.com/)
 
-Website: https://dvdwholesaleshop.com/
+Learn more about our store and wholesale service:
+
+[About DVD Wholesale Shop](https://dvdwholesaleshop.com/about/)
